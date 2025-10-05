@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">MyProjectEmptyInfoReciclaUsers</string>
+
+    //codigo para la lista desplegable del rol
+
+    <string-array name="ro">
+        <item>Ciudadano</item>
+        <item>GestorECA</item>
+        <item>Administrador</item>
+    </string-array>
+
+    //codigo para la lista desplegable del tipo de documento
+
+    <string-array name="tipos_documento">
+        <item>Cédula de Ciudadanía</item>
+        <item>Cédula de Extranjería</item>
+        <item>Tarjeta de Identidad</item>
+        <item>Pasaporte</item>
+    </string-array>
+
+    //codigo para la lista desplegable del genero
+
+    <string-array name="genero">
+        <item>Masculino</item>
+        <item>Femenino</item>
+        <item>Otro</item>
+    </string-array>
+
+    //codigo para la lista desplegable del estado
+
+    <string-array name="estado">
+        <item>activo</item>
+        <item>inactivo</item>
+        <item>bloqueado</item>
+    </string-array>
+</resources>
